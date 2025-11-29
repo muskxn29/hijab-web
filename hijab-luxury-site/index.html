@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Modest Styles | Home</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light luxury-navbar sticky-top">
+        <div class="container py-2">
+            <!-- Brand / Logo -->
+            <a class="navbar-brand d-flex align-items-center gap-2 brand-pill" href="index.html">
+                <span class="brand-mark">MS</span>
+                <span class="fw-semibold">Modest Syles</span>
+            </a>
+
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-center" id="mainNavbar">
+                <ul class="navbar-nav mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="shop.html">Shop</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="d-flex align-items-center gap-2 navbar-icons-wrapper">
+                <form class="d-none d-lg-flex align-items-center position-relative luxury-search-form" role="search">
+                    <input
+                        type="search"
+                        class="form-control form-control-sm luxury-search-input"
+                        placeholder="Search products"
+                        aria-label="Search"
+                    />
+                </form>
+
+                <button class="btn icon-btn search-toggle-btn" type="button" aria-label="Toggle search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+
+                <button
+                    class="btn icon-btn user-btn"
+                    type="button"
+                    aria-label="User account"
+                    data-bs-toggle="modal"
+                    data-bs-target="#loginModal"
+                >
+                    <i class="fa-regular fa-user"></i>
+                </button>
+
+                <button
+                    class="btn icon-btn cart-toggle-btn position-relative"
+                    type="button"
+                    aria-label="Open cart"
+                    data-bs-toggle="offcanvas"
+                    data-bs-target="#cartOffcanvas"
+                    aria-controls="cartOffcanvas"
+                >
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count-badge badge rounded-pill">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero: Carousel + Content -->
+        <section class="section-padding hero-section" id="hero">
+            <div class="container">
+                <div class="row g-4 align-items-center">
+                    <!-- Left 6-grid: Premium carousel -->
+                    <div class="col-12 col-lg-6">
+                        <div id="heroCarousel" class="carousel slide hero-carousel" data-bs-ride="carousel">
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                            </div>
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <div class="hero-carousel-item luxury-card p-4 d-flex flex-column justify-content-between">
+                                        <figure class="hero-photo mb-3">
+                                            <img src="https://www.customprintscarf.com/uploads/202215399/oem-odm-digital-print-silk-hijab57319689273.jpg" alt="Elegant woman in navy abaya and pastel hijab" />
+                                        </figure>
+                                        <div>
+                                            <p class="hero-eyebrow mb-2">Chiffon Collection</p>
+                                            <h2 class="h4 mb-2">Weightless drape, effortless elegance</h2>
+                                            <p class="text-muted small mb-0">
+                                                Ultra-fine chiffon hijabs that flow with every movement, finished with delicate edges for a polished look.
+                                            </p>
+                                        </div>
+                                        <div class="d-flex align-items-center justify-content-between mt-4">
+                                            <span class="badge-soft">Chiffon hijabs</span>
+                                            <span class="small text-muted">Soft beige & pastel tones</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="hero-carousel-item luxury-card p-4 d-flex flex-column justify-content-between">
+                                        <figure class="hero-photo mb-3">
+                                            <img src="https://tse3.mm.bing.net/th/id/OIP.9L3gB70obRt0U0BANifXaAHaJQ?pid=Api&P=0&h=180" alt="Elegant woman in black abaya and red hijab" />
+                                        </figure>
+                                        <div>
+                                            <p class="hero-eyebrow mb-2">Jersey Essentials</p>
+                                            <h2 class="h4 mb-2">Comfort that moves with you</h2>
+                                            <p class="text-muted small mb-0">
+                                                Buttery-soft jersey hijabs with four-way stretch, designed to stay in place from dawn to dusk.
+                                            </p>
+                                        </div>
+                                        <div class="d-flex align-items-center justify-content-between mt-4">
+                                            <span class="badge-soft">Jersey hijabs</span>
+                                            <span class="small text-muted">No pins, no slipping</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="hero-carousel-item luxury-card p-4 d-flex flex-column justify-content-between">
+                                        <figure class="hero-photo mb-3">
+                                            <img src="https://tse3.mm.bing.net/th/id/OIP.9L3gB70obRt0U0BANifXaAHaJQ?pid=Api&P=0&h=180" alt="Elegant woman in black abaya and red hijab" />
+                                        </figure>
+                                        <div>
+                                            <p class="hero-eyebrow mb-2">Cotton Everyday</p>
+                                            <h2 class="h4 mb-2">Breathable, beautifully structured</h2>
+                                            <p class="text-muted small mb-0">
+                                                Textured cotton hijabs that hold their shape, perfect for busy days and polished layering.
+                                            </p>
+                                        </div>
+                                        <div class="d-flex align-items-center justify-content-between mt-4">
+                                            <span class="badge-soft">Cotton hijabs</span>
+                                            <span class="small text-muted">All-day comfort</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Right 6-grid: Heading, text, CTA -->
+                    <div class="col-12 col-lg-6">
+                        <p class="text-uppercase small tracking mb-2">New season, quiet luxury</p>
+                        <h1 class="display-6 display-lg-5 section-title mb-3">
+                            Discover the perfect style for every occasion
+                        </h1>
+                        <p class="text-muted mb-4">
+                            From airy chiffon to buttery jersey and breathable cotton, every Hijab Luxe piece is designed to wrap you in
+                            effortless elegance—whether you are dressing for a quiet morning, a busy workday, or a celebration that lasts all night.
+                        </p>
+                        <div class="d-flex flex-wrap align-items-center gap-3">
+                            <a href="shop.html" class="btn btn-luxury">
+                                Explore All Products Now
+                            </a>
+                            <div class="d-flex flex-column small text-muted">
+                                <span><i class="fa-solid fa-circle-check me-1"></i> Curated pastel palettes</span>
+                                <span><i class="fa-solid fa-circle-check me-1"></i> Worldwide shipping</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Brand story: 8 / 4 grid -->
+        <section class="section-padding brand-story-section pt-0">
+            <div class="container">
+                <div class="row g-4 align-items-center">
+                    <div class="col-12 col-lg-8">
+                        <h2 class="h4 mb-3">A brand born from softness</h2>
+                        <p class="text-muted">
+                            Modest Styles was created for women who want their wardrobe to feel as considered as their day. We design with slow luxury in mind—
+                            refining each silhouette, color, and fabric until it feels effortless to wear and beautiful to style.
+                        </p>
+                        <p class="text-muted mb-0">
+                            Our pastel-driven palette is inspired by the softness of first light: whisper-beige, cloud-like blues, and barely-there
+                            pinks that layer seamlessly with the pieces you already love. Every hijab is finished with delicate details so you can
+                            drape, pin, and style with ease.
+                        </p>
+                    </div>
+                    <div class="col-12 col-lg-4">
+                        <div class="brand-story-image luxury-card p-4 d-flex flex-column justify-content-between">
+                            <div class="mb-3">
+                                <p class="hero-eyebrow mb-1">Our fabrics</p>
+                                <h3 class="h6 mb-2">Soft to touch, made to last</h3>
+                                <p class="small text-muted mb-0">
+                                    A curated edit of chiffon, jersey, and cotton chosen for their drape, breathability, and everyday durability.
+                                </p>
+                            </div>
+                            <div class="d-flex flex-wrap gap-2 mt-3">
+                                <span class="badge-soft">Chiffon</span>
+                                <span class="badge-soft">Jersey</span>
+                                <span class="badge-soft">Cotton</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Shop panel category: masonry-style product grid -->
+        <section class="section-padding shop-preview-section">
+            <div class="container">
+                <div class="row align-items-end mb-4 g-2">
+                    <div class="col-12 col-md-8">
+                        <h2 class="h4 mb-2">Featured hijab edits</h2>
+                        <p class="text-muted mb-0">
+                            Explore eight of our most-loved pieces across chiffon, jersey, and cotton collections.
+                        </p>
+                    </div>
+                    <div class="col-12 col-md-4 text-md-end">
+                        <a href="shop.html" class="small text-decoration-none text-muted">
+                            View full collection <i class="fa-solid fa-arrow-right-long ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+                    <!-- 8 premium products -->
+                    <div class="col">
+                        <div class="card luxury-card product-card h-100">
+                            <div class="product-image bg-beige-soft"></div>
+                            <div class="card-body">
+                                <img src="https://www.ayeshas-collection.com/cdn/shop/files/BeigeChiffonHijab.jpg?v=1720802912&width=1346" alt="">
+                                <span class="badge-soft mb-2">Chiffon Hijabs</span>
+                                <h3 class="h6 mb-1">Cloud Beige Chiffon</h3>
+                                <p class="small text-muted mb-2">A weightless, semi-sheer chiffon with a buttery drape.</p>
+                                <div class="d-flex justify-content-between align-items-center small">
+                                    <span class="fw-semibold">$29</span>
+                                    <button class="btn btn-sm btn-outline-secondary rounded-pill add-to-cart-btn" type="button" data-product-name="Cloud Beige Chiffon" data-product-price="29" data-product-category="Chiffon Hijabs">
+                                        Add to cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card luxury-card product-card h-100">
+                            <div class="product-image bg-pink-soft"></div>
+                            <div class="card-body">
+                                <img src="https://veiled.com/cdn/shop/files/chiffon-lite-hijab-dusty-rose-214672.jpg?v=1711765578&width=1257" alt="">
+                                <span class="badge-soft mb-2">Chiffon Hijabs</span>
+                                <h3 class="h6 mb-1">Rose Mist Chiffon</h3>
+                                <p class="small text-muted mb-2">Soft baby pink tones that frame the face with warmth.</p>
+                                <div class="d-flex justify-content-between align-items-center small">
+                                    <span class="fw-semibold">$29</span>
+                                    <button class="btn btn-sm btn-outline-secondary rounded-pill add-to-cart-btn" type="button" data-product-name="Rose Mist Chiffon" data-product-price="29" data-product-category="Chiffon Hijabs">
+                                        Add to cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card luxury-card product-card h-100">
+                            <div class="product-image bg-sky-soft"></div>
+                            <div class="card-body">
+                                <img src="https://i.pinimg.com/736x/89/35/e8/8935e8f703ed111b145f6b083b032a9c.jpg" alt="">
+                                <span class="badge-soft mb-2">Chiffon Hijabs</span>
+                                <h3 class="h6 mb-1">Skyline Chiffon</h3>
+                                <p class="small text-muted mb-2">Light sky blue chiffon for serene, elevated looks.</p>
+                                
+                                <div class="d-flex justify-content-between align-items-center small">
+                                    <span class="fw-semibold">$29</span>
+                                    <button class="btn btn-sm btn-outline-secondary rounded-pill add-to-cart-btn" type="button" data-product-name="Skyline Chiffon" data-product-price="29" data-product-category="Chiffon Hijabs">
+                                        Add to cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card luxury-card product-card h-100">
+                            <div class="product-image bg-grey-soft"></div>
+                            <div class="card-body">
+                                <img src="http://abayabuth.com/cdn/shop/products/Latte-Jersy-Hijab-067_1200x1200.jpg?v=1625413228" alt="">
+                                <span class="badge-soft mb-2">Jersey Hijabs</span>
+                                <h3 class="h6 mb-1">Morning Dew Jersey</h3>
+                                <p class="small text-muted mb-2">Non-slip, pinless jersey for effortless everyday wear.</p>
+                                <div class="d-flex justify-content-between align-items-center small">
+                                    <span class="fw-semibold">$32</span>
+                                    <button class="btn btn-sm btn-outline-secondary rounded-pill add-to-cart-btn" type="button" data-product-name="Morning Dew Jersey" data-product-price="32" data-product-category="Jersey Hijabs">
+                                        Add to cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card luxury-card product-card h-100">
+                            <div class="product-image bg-pink-soft"></div>
+                            <div class="card-body">
+                                <img src="https://eternalhijabs.com/wp-content/uploads/2022/01/DSC_5743-1363x2048.jpg" alt="">
+                                <span class="badge-soft mb-2">Jersey Hijabs</span>
+                                <h3 class="h6 mb-1">Blush Drift Jersey</h3>
+                                <p class="small text-muted mb-2">Buttery stretch and pastel blush tones for all-day comfort.</p>
+                                <div class="d-flex justify-content-between align-items-center small">
+                                    <span class="fw-semibold">$32</span>
+                                    <button class="btn btn-sm btn-outline-secondary rounded-pill add-to-cart-btn" type="button" data-product-name="Blush Drift Jersey" data-product-price="32" data-product-category="Jersey Hijabs">
+                                        Add to cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card luxury-card product-card h-100">
+                            <div class="product-image bg-beige-soft"></div>
+                            <div class="card-body">
+                                <img src="https://veiled.com/cdn/shop/products/everyday-crinkle-hijab-alabaster-922185_1200x.jpg?v=1596190719" alt="">
+                                <span class="badge-soft mb-2">Cotton Hijabs</span>
+                                <h3 class="h6 mb-1">Alabaster Cotton</h3>
+                                <p class="small text-muted mb-2">Lightweight cotton with a subtle, structured texture.</p>
+                                <div class="d-flex justify-content-between align-items-center small">
+                                    <span class="fw-semibold">$27</span>
+                                    <button class="btn btn-sm btn-outline-secondary rounded-pill add-to-cart-btn" type="button" data-product-name="Alabaster Cotton" data-product-price="27" data-product-category="Cotton Hijabs">
+                                        Add to cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card luxury-card product-card h-100">
+                            <div class="product-image bg-sky-soft"></div>
+                            <div class="card-body">
+                                <img src="https://i.pinimg.com/originals/eb/4e/2f/eb4e2f9e34782776f116af09ed225511.jpg" alt="">
+                                <span class="badge-soft mb-2">Cotton Hijabs</span>
+                                <h3 class="h6 mb-1">Soft Sky Cotton</h3>
+                                <p class="small text-muted mb-2">Breathable cotton in a halo of light sky blue.</p>
+                                <div class="d-flex justify-content-between align-items-center small">
+                                    <span class="fw-semibold">$27</span>
+                                    <button class="btn btn-sm btn-outline-secondary rounded-pill add-to-cart-btn" type="button" data-product-name="Soft Sky Cotton" data-product-price="27" data-product-category="Cotton Hijabs">
+                                        Add to cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card luxury-card product-card h-100">
+                            <div class="product-image bg-grey-soft"></div>
+                            <div class="card-body">
+                                <img src="https://i.pinimg.com/originals/b9/f4/00/b9f400b7f1e4033d8a4050756617c43a.jpg" alt="">
+                                <span class="badge-soft mb-2">Cotton Hijabs</span>
+                                <h3 class="h6 mb-1">Porcelain Cotton</h3>
+                                <p class="small text-muted mb-2">A very light grey cotton that pairs with everything.</p>
+                                <div class="d-flex justify-content-between align-items-center small">
+                                    <span class="fw-semibold">$27</span>
+                                    <button class="btn btn-sm btn-outline-secondary rounded-pill add-to-cart-btn" type="button" data-product-name="Porcelain Cotton" data-product-price="27" data-product-category="Cotton Hijabs">
+                                        Add to cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics panel -->
+        <section class="section-padding stats-section pt-3">
+            <div class="container">
+                <div class="row justify-content-between align-items-end mb-4 g-2">
+                    <div class="col-12 col-md-6">
+                        <h2 class="h4 mb-2">Quietly trusted, beautifully worn</h2>
+                        <p class="text-muted mb-0">
+                            Women around the world have chosen Hijab Luxe to elevate their everyday wardrobe.
+                        </p>
+                    </div>
+                </div>
+                <div class="row g-3">
+                    <div class="col-6 col-md-3">
+                        <div class="luxury-card stat-card text-center p-4 h-100">
+                            <div class="stat-number mb-1">10+</div>
+                            <p class="mb-0 small text-muted">Years of quality craftsmanship</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="luxury-card stat-card text-center p-4 h-100">
+                            <div class="stat-number mb-1">50k+</div>
+                            <p class="mb-0 small text-muted">Pieces styled and sold</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="luxury-card stat-card text-center p-4 h-100">
+                            <div class="stat-number mb-1">30k+</div>
+                            <p class="mb-0 small text-muted">Happy customers worldwide</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="luxury-card stat-card text-center p-4 h-100">
+                            <div class="stat-number mb-1">20+</div>
+                            <p class="mb-0 small text-muted">Countries we ship to</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bestseller section: women's products -->
+        <section class="section-padding bestseller-section pt-3">
+            <div class="container">
+                <div class="d-flex flex-wrap justify-content-between align-items-end mb-4 g-2">
+                    <div>
+                        <h2 class="h4 mb-2">Bestsellers for every silhouette</h2>
+                        <p class="text-muted mb-0">
+                            From flowing abayas to tailored tunics, discover pieces that complete your look.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+                    <!-- Hijabs -->
+                    <div class="col">
+                        <div class="card luxury-card bestseller-card h-100">
+                            <div class="product-image bg-beige-soft"></div>
+                            <div class="card-body">
+                                <img src="https://www.hijab-style.com/wp-content/uploads/2018/12/via-Inayahc.jpg" alt="">
+                                <span class="badge-soft mb-2">Hijabs</span>
+                                <h3 class="h6 mb-1">Signature Pastel Hijab Edit</h3>
+                                <p class="small text-muted mb-2">A curated trio of chiffon, jersey, and cotton in our softest tones.</p>
+                                <span class="small fw-semibold">From $79</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Abaya -->
+                    <div class="col">
+                        <div class="card luxury-card bestseller-card h-100">
+                            
+                            <div class="card-body">
+                                <img src="https://tse4.mm.bing.net/th/id/OIP.GKQWc1bNkvOckXOCyn5PggHaKc?pid=Api&P=0&h=180" alt="">
+                                <span class="badge-soft mb-2">Abaya</span>
+                                <h3 class="h6 mb-1">Dusk Silk Abaya</h3>
+                                <p class="small text-muted mb-2">A fluid, floor-skimming abaya with subtle sheen and movement.</p>
+                                <span class="small fw-semibold">$149</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kaftaan -->
+                    <div class="col">
+                        <div class="card luxury-card bestseller-card h-100">
+                            <div class="product-image bg-sky-soft"></div>
+                            <div class="card-body">
+                                <img src="https://tse4.mm.bing.net/th/id/OIP.ZMOxWPrv5a3zTvLkC9lotgHaJQ?pid=Api&P=0&h=180" alt="">
+                                <span class="badge-soft mb-2">Kaftaan</span>
+                                <h3 class="h6 mb-1">Celestial Kaftaan</h3>
+                                <p class="small text-muted mb-2">Light-as-air kaftaan with understated pastel embroidery.</p>
+                                <span class="small fw-semibold">$135</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Shawls -->
+                    <div class="col">
+                        <div class="card luxury-card bestseller-card h-100">
+                            <div class="product-image bg-pink-soft"></div>
+                            <div class="card-body">
+                                <img src="https://www.kaktusmoda.com/i/l/005/0057266_soft-textured-herringbone-thick-womens-shawl-pink.jpeg" alt="">
+                                <span class="badge-soft mb-2">Shawls</span>
+                                <h3 class="h6 mb-1">Soft Bloom Shawl</h3>
+                                <p class="small text-muted mb-2">Oversized shawl that layers gracefully over any outfit.</p>
+                                <span class="small fw-semibold">$59</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tunic (punic) -->
+                    <div class="col">
+                        <div class="card luxury-card bestseller-card h-100">
+                            <div class="product-image bg-grey-soft"></div>
+                            <div class="card-body">
+                                <img src="https://i.pinimg.com/originals/ce/2f/c6/ce2fc621c5f0a75aebc6f98ecf2e8335.jpg" alt="">
+                                <span class="badge-soft mb-2">Tunic</span>
+                                <h3 class="h6 mb-1">Pastel Line Tunic</h3>
+                                <p class="small text-muted mb-2">Tailored tunic with a relaxed fit, made for layering.</p>
+                                <span class="small fw-semibold">$89</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Scarfs -->
+                    <div class="col">
+                        <div class="card luxury-card bestseller-card h-100">
+                            <div class="product-image bg-beige-soft"></div>
+                            <div class="card-body">
+                                <img src="https://tse1.mm.bing.net/th/id/OIP.USqGZSOksd9jSoaLIYT1CAHaJN?pid=Api&P=0&h=180" alt="">
+                                <span class="badge-soft mb-2">Scarfs</span>
+                                <h3 class="h6 mb-1">Halo Scarf</h3>
+                                <p class="small text-muted mb-2">A light scarf that doubles as a delicate wrap for cooler evenings.</p>
+                                <span class="small fw-semibold">$39</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Jilbabs -->
+                    <div class="col">
+                        <div class="card luxury-card bestseller-card h-100">
+                            <div class="product-image bg-sky-soft"></div>
+                            <div class="card-body">
+                                <img src="https://assets0.mirraw.com/images/11725907/4_(2)_zoom.jpg?1706788138" alt="">
+                                <span class="badge-soft mb-2">Jilbabs</span>
+                                <h3 class="h6 mb-1">Serenity Jilbab</h3>
+                                <p class="small text-muted mb-2">A flowing jilbab that balances coverage with breathability.</p>
+                                <span class="small fw-semibold">$119</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Jams / Jamis -->
+                    <div class="col">
+                        <div class="card luxury-card bestseller-card h-100">
+                            <div class="product-image bg-pink-soft"></div>
+                            <div class="card-body">
+                                <img src="https://thebeinghijabi.com/wp-content/uploads/2022/10/0AA7604A-29C9-41F9-BB3B-D27B633463D9-1236x1536.jpeg" alt="">
+                                <span class="badge-soft mb-2">Jams / Jamis</span>
+                                <h3 class="h6 mb-1">Lounge Jamis Set</h3>
+                                <p class="small text-muted mb-2">Soft loungewear co-ord perfect for slow mornings and evenings.</p>
+                                <span class="small fw-semibold">$99</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Burkha -->
+                    <!-- <div class="col">
+                        <div class="card luxury-card bestseller-card h-100">
+                            <div class="product-image bg-grey-soft overflow-hidden">
+                                <img src="images/burkha-noir-veil.jpg" alt="Noir Veil Burkha with elegant full coverage" />
+                            </div>
+                            <div class="card-body">
+                                <span class="badge-soft mb-2">Burkha</span>
+                                <h3 class="h6 mb-1">Noir Veil Burkha</h3>
+                                <p class="small text-muted mb-2">A classic, full-coverage silhouette with gentle drape.</p>
+                                <span class="small fw-semibold">$139</span>
+                            </div>
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="luxury-footer mt-5">
+        <div class="container py-5">
+            <div class="row g-4">
+                <div class="col-12 col-md-4">
+                    <a class="navbar-brand d-flex align-items-center gap-2 brand-pill" href="index.html">
+                <span class="brand-mark">MS</span>
+                <span class="fw-semibold">Modest Syles</span>
+            </a>
+                    <p class="mb-0 text-muted">
+                        Timeless, elegant hijabs and modestwear designed with luxurious fabrics and thoughtful details.
+                    </p>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h6 class="mb-3">Quick Links</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h6 class="mb-3">Contact</h6>
+                    <ul class="list-unstyled text-muted small mb-0">
+                        <li>info@modestsyles.com</li>
+                        <li>+1 (000) 123-4567</li>
+                        <li>Mon–Fri, 9am–6pm</li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-3">
+                    <h6 class="mb-3">Follow us</h6>
+                    <div class="d-flex gap-3 fs-5">
+                        <a href="#" aria-label="Instagram" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Pinterest" class="social-link"><i class="fa-brands fa-pinterest"></i></a>
+                        <a href="#" aria-label="TikTok" class="social-link"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="border-top small text-center text-muted py-3">
+            &copy; 2025 Modest Styles. All rights reserved.
+            <p>DESIGNED BY MUSKAN RASALKAR</p>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content luxury-modal">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title">Sign in to Hijab Luxe</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="loginEmail" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="loginEmail" placeholder="you@example.com" />
+                        </div>
+                        <div class="mb-3">
+                            <label for="loginPassword" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="loginPassword" placeholder="••••••••" />
+                        </div>
+                        <button type="submit" class="btn btn-luxury w-100">Sign in</button>
+                    </form>
+                    <p class="small text-muted mt-3 mb-0">
+                        This is a demo login experience—no real account is created.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Offcanvas Cart -->
+    <div
+        class="offcanvas offcanvas-end luxury-cart-offcanvas"
+        tabindex="-1"
+        id="cartOffcanvas"
+        aria-labelledby="cartOffcanvasLabel"
+        data-bs-scroll="true"
+    >
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="cartOffcanvasLabel">Your Cart</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column">
+            <ul class="list-unstyled mb-4 cart-items-scroll" id="cartItems">
+                <!-- Cart items will be rendered here by JS -->
+            </ul>
+            <div class="mt-auto border-top pt-3 d-flex justify-content-between align-items-center">
+                <span class="fw-semibold">Total</span>
+                <span class="fw-bold" id="cartTotal">$0</span>
+            </div>
+            <button class="btn btn-luxury w-100 mt-3" type="button">Proceed to checkout</button>
+        </div>
+    </div>
+
+    <!-- Scroll to top button -->
+    <button type="button" class="scroll-top-btn" aria-label="Scroll to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Cart toast -->
+    <div class="position-fixed bottom-0 end-0 p-3 cart-toast-container" style="z-index: 1080;">
+        <div
+            id="cartToast"
+            class="toast align-items-center cart-toast"
+            role="alert"
+            aria-live="assertive"
+            aria-atomic="true"
+            data-bs-delay="2200"
+            data-bs-autohide="true"
+        >
+            <div class="d-flex">
+                <div class="toast-body small">
+                    Item added to your cart.
+                </div>
+                <button
+                    type="button"
+                    class="btn-close btn-close-dark me-2 m-auto"
+                    data-bs-dismiss="toast"
+                    aria-label="Close"
+                ></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
